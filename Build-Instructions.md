@@ -74,9 +74,11 @@ The trimmer potentiometer (or "knob"!) adds interactivity to the circuit by allo
 
 ### 7. Battery
 
-At this point, your circuit is almost complete - except it lacks power! In order to not have to deal with voltage conversion, we're using an `A23` battery, and the associated holder, to provide the juice we need. The battery holder comes with a screw and nut, which allow it to be affixed to the PCB (just finger tight should be fine).  
+At this point, your circuit is almost complete - except it lacks power! In order to not have to deal with voltage conversion, we're using an `A23` battery, and the associated holder, to provide the juice we need. The battery holder comes with a screw and nut, which allow it to be affixed to the PCB (just finger tight should be fine).  Note that in order for the holder to lay flat against the PCB, the wires should sit within the indentations on either side of the holder.  
 
 ![battery holder](https://github.com/NorthCoastModularCollective/Mt.-Brighton-Avalanche-Oscillator/raw/master/media/720/IMG_4395.jpg)
+
+![battery holder indentation](https://github.com/NorthCoastModularCollective/Mt.-Brighton-Avalanche-Oscillator/raw/master/media/720/battery_indentation.jpg)
 
 ![battery holder affixed](https://github.com/NorthCoastModularCollective/Mt.-Brighton-Avalanche-Oscillator/raw/master/media/720/IMG_4397.jpg)
 
