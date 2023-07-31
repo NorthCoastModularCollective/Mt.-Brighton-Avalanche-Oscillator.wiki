@@ -28,4 +28,14 @@ Take the battery out of the synth and set the multimeter to the resistance/ohms 
 With the battery in, and knob to the full clockwise position, set the multimeter back to DCV and place the red probe on the + and the black probe on the top-right-most pin of the potentiometer. You should see a reading somewhere around 2 volts. If you were to twist the knob fully counter-clockwise, it should change to 0. If you're getting readings that are really off - like always 0 - then there might be something wrong with the potentiometer. Replacing it might be required. 
 ![C0551B63-D9FC-4DC1-BB69-D117F77267E4_1_201_a](https://github.com/NorthCoastModularCollective/Mt.-Brighton-Avalanche-Oscillator/assets/6989685/23c13cab-0669-4653-8282-14076b851db6)
 
+## Check the transistor
 
+7.9
+
+## Check the capacitor
+
+9.6
+
+## Check the LED
+
+1.6
