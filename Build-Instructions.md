@@ -101,3 +101,5 @@ Now, add the battery, with the negative side pushing against the spring. :zap:
 There's no on/off switch, so as soon as the battery completes the circuit, we're live! The LED should be lit, and nothing should be smoking - if either of these are not true, remove the battery immediately and seek troubleshooting assistance. Plug a portable speaker into the mono jack, set an appropriate volume level, and tweak the potentiometer knob until your heart's content! Congratulations! You just created an electronic instrument!! :metal: :bowtie: :metal:  
 
 ![LED lit](https://github.com/NorthCoastModularCollective/Mt.-Brighton-Avalanche-Oscillator/raw/master/media/720/IMG_4406.jpg)
+
+If it isn't working as expected, take a look at our [troubleshooting guide](https://github.com/NorthCoastModularCollective/Mt.-Brighton-Avalanche-Oscillator/wiki/Troubleshooting) for some ideas on where to look for issues. 
